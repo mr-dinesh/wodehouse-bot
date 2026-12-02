@@ -3,46 +3,19 @@
     "id": 1,
     "text": "He looked like a sheep with a secret sorrow.",
     "character": "Narrator",
-    "book": "The Code of the Woosters",
-    "year": 1938,
+    "book": "The Inimitable Jeeves",
+    "year": 1923,
     "format": "simile",
     "setup": null,
     "dialogue_response": null,
     "tags": [
       "simile",
-      "appearance",
-      "Spode"
-    ]
-  },
-  {
-    "id": 2,
-    "text": "She looked at me as if I were some sort of strange insect that had crawled out from under a flat stone.",
-    "character": "Bertie",
-    "book": "Right Ho, Jeeves",
-    "year": 1934,
-    "format": "simile",
-    "setup": null,
-    "dialogue_response": null,
-    "tags": [
-      "simile",
-      "Aunt Agatha",
-      "Bertie"
-    ]
-  },
-  {
-    "id": 3,
-    "text": "The laughs, which had started well, faded like a bugle call in a distant wood.",
-    "character": "Narrator",
-    "book": "Carry On, Jeeves",
-    "year": 1925,
-    "format": "simile",
-    "setup": null,
-    "dialogue_response": null,
-    "tags": [
-      "simile",
-      "laughter",
-      "atmosphere"
-    ]
+      "appearance"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "Aunt Agatha Makes a Bloomer"
+    }
   },
   {
     "id": 4,
@@ -63,8 +36,8 @@
     "id": 5,
     "text": "She fitted into my biggest armchair as if it had been built round her by someone who knew they were wearing armchairs tight about the hips that season.",
     "character": "Bertie",
-    "book": "The Mating Season",
-    "year": 1949,
+    "book": "My Man Jeeves",
+    "year": 1919,
     "format": "simile",
     "setup": null,
     "dialogue_response": null,
@@ -72,23 +45,31 @@
       "simile",
       "appearance",
       "Bertie"
-    ]
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "Jeeves and the Unbidden Guest"
+    }
   },
   {
     "id": 6,
-    "text": "I'm not absolutely certain of my facts, but I rather fancy it's Shakespeare who says that it's always just when a fellow is feeling particularly braced with things in general that Fate sneaks up behind him with the bit of lead piping.",
+    "text": "I rather fancy it’s Shakespeare … who says that it’s always just when a chappie is feeling particularly top-hole, and more than usually braced with things in general that Fate sneaks up behind him with a bit of lead piping.",
     "character": "Bertie",
-    "book": "The Code of the Woosters",
-    "year": 1938,
-    "format": "setup_quote",
-    "setup": "Bertie, briefly at peace with the world, on the nature of his luck:",
+    "book": "My Man Jeeves",
+    "year": 1919,
+    "format": "simile",
+    "setup": null,
     "dialogue_response": null,
     "tags": [
       "Bertie",
       "fate",
       "Shakespeare",
       "philosophy"
-    ]
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "Jeeves and the Unbidden Guest"
+    }
   },
   {
     "id": 7,
@@ -122,41 +103,6 @@
     ]
   },
   {
-    "id": 9,
-    "text": "The voice of Love seemed to call to me, but it was a wrong number.",
-    "character": "Bertie",
-    "book": "Right Ho, Jeeves",
-    "year": 1934,
-    "format": "setup_quote",
-    "setup": "Bertie, reflecting on a romantic entanglement that was not going as hoped:",
-    "dialogue_response": null,
-    "tags": [
-      "setup_quote",
-      "love",
-      "Bertie",
-      "romance"
-    ]
-  },
-  {
-    "id": 10,
-    "text": "Jeeves, I have an idea.",
-    "character": "Bertie",
-    "book": "Right Ho, Jeeves",
-    "year": 1934,
-    "format": "dialogue",
-    "setup": "On being asked to resolve a situation entirely of his own making:",
-    "dialogue_response": {
-      "text": "I would advise against it, sir.",
-      "character": "Jeeves"
-    },
-    "tags": [
-      "dialogue",
-      "Jeeves",
-      "Bertie",
-      "ideas"
-    ]
-  },
-  {
     "id": 11,
     "text": "I don't know if you have had the same experience, but one of the drawbacks of being engaged to one girl while you are in love with another is that conversations with the former are apt to become a little difficult.",
     "character": "Bertie",
@@ -177,21 +123,6 @@
     ]
   },
   {
-    "id": 12,
-    "text": "Aunt Agatha is not a woman who is lightly thwarted.",
-    "character": "Bertie",
-    "book": "The Inimitable Jeeves",
-    "year": 1923,
-    "format": "character_spotlight",
-    "setup": null,
-    "dialogue_response": null,
-    "tags": [
-      "character_spotlight",
-      "Aunt Agatha",
-      "Bertie"
-    ]
-  },
-  {
     "id": 13,
     "text": "Lord Emsworth's attention had been riveted, from the very first moment, on the Empress of Blandings. She was looking even more rotund and beautiful than ever.",
     "character": "Narrator",
@@ -205,37 +136,6 @@
       "Emsworth",
       "Blandings",
       "Empress"
-    ]
-  },
-  {
-    "id": 14,
-    "text": "Comrade, I am with you. Let us go and baffle them.",
-    "character": "Psmith",
-    "book": "Psmith in the City",
-    "year": 1910,
-    "format": "character_spotlight",
-    "setup": null,
-    "dialogue_response": null,
-    "tags": [
-      "character_spotlight",
-      "Psmith",
-      "camaraderie"
-    ]
-  },
-  {
-    "id": 15,
-    "text": "My Aunt Agatha, the one who chews broken bottles and kills rats with her teeth.",
-    "character": "Bertie",
-    "book": "The Inimitable Jeeves",
-    "year": 1923,
-    "format": "situation",
-    "setup": "On Aunts:",
-    "dialogue_response": null,
-    "tags": [
-      "situation",
-      "Aunt Agatha",
-      "Bertie",
-      "aunts"
     ]
   },
   {
@@ -287,22 +187,6 @@
     ]
   },
   {
-    "id": 19,
-    "text": "There is no surer foundation for a beautiful friendship than a mutual taste in literature.",
-    "character": "Narrator",
-    "book": "The Adventures of Sally",
-    "year": 1922,
-    "format": "wildcard",
-    "setup": "On the basis of true friendship:",
-    "dialogue_response": null,
-    "tags": [
-      "wildcard",
-      "friendship",
-      "books",
-      "literature"
-    ]
-  },
-  {
     "id": 20,
     "text": "Uncle Fred was a man who went about the world scattering light-heartedness as a dog scatters fleas.",
     "character": "Narrator",
@@ -320,10 +204,10 @@
   },
   {
     "id": 21,
-    "text": "He looked as if he had been poured into his clothes and had forgotten to say 'when'.",
+    "text": "The Right Hon. was a tubby little chap who looked as if he had been poured into his clothes and had forgotten to say ‘When!’",
     "character": "Narrator",
-    "book": "Very Good, Jeeves",
-    "year": 1930,
+    "book": "The Inimitable Jeeves",
+    "year": 1923,
     "format": "simile",
     "setup": null,
     "dialogue_response": null,
@@ -331,7 +215,11 @@
       "simile",
       "appearance",
       "Bertie"
-    ]
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "The Purity of the Turf"
+    }
   },
   {
     "id": 22,
@@ -346,21 +234,6 @@
       "simile",
       "entrance",
       "atmosphere"
-    ]
-  },
-  {
-    "id": 23,
-    "text": "He moved through the crowd with the easy grace of a carthorse making its way through a field of standing corn.",
-    "character": "Narrator",
-    "book": "Right Ho, Jeeves",
-    "year": 1934,
-    "format": "simile",
-    "setup": null,
-    "dialogue_response": null,
-    "tags": [
-      "simile",
-      "movement",
-      "Tuppy"
     ]
   },
   {
@@ -425,22 +298,6 @@
     ]
   },
   {
-    "id": 28,
-    "text": "Never put anything on paper, my boy, and never trust a man with a small black moustache.",
-    "character": "Bertie",
-    "book": "Carry On, Jeeves",
-    "year": 1925,
-    "format": "setup_quote",
-    "setup": "Bertie, passing on the sum total of his uncle's worldly wisdom:",
-    "dialogue_response": null,
-    "tags": [
-      "setup_quote",
-      "Bertie",
-      "advice",
-      "wisdom"
-    ]
-  },
-  {
     "id": 29,
     "text": "You can't be a successful Dictator and design women's hats. One or the other. Both is out.",
     "character": "Narrator",
@@ -473,41 +330,6 @@
     ]
   },
   {
-    "id": 31,
-    "text": "She was a girl who was more or less moulded on the lines of Cleopatra, and personally I have always thought that if Cleopatra had been a bit taller and her hair a bit darker she might have looked rather like Corky.",
-    "character": "Bertie",
-    "book": "Carry On, Jeeves",
-    "year": 1925,
-    "format": "setup_quote",
-    "setup": "Bertie, attempting to describe a female acquaintance:",
-    "dialogue_response": null,
-    "tags": [
-      "setup_quote",
-      "Bertie",
-      "beauty",
-      "romance"
-    ]
-  },
-  {
-    "id": 32,
-    "text": "Bertie, you are an ass.",
-    "character": "Aunt Dahlia",
-    "book": "Right Ho, Jeeves",
-    "year": 1934,
-    "format": "dialogue",
-    "setup": "After Bertie presents what he considers a perfectly sound scheme:",
-    "dialogue_response": {
-      "text": "Yes, Aunt Dahlia.",
-      "character": "Bertie"
-    },
-    "tags": [
-      "dialogue",
-      "Aunt Dahlia",
-      "Bertie",
-      "schemes"
-    ]
-  },
-  {
     "id": 33,
     "text": "Jeeves, what would I do without you?",
     "character": "Bertie",
@@ -524,74 +346,6 @@
       "Bertie",
       "Jeeves",
       "gratitude"
-    ]
-  },
-  {
-    "id": 34,
-    "text": "Bingo, old fruit, you can't keep falling in love with a different girl every two weeks.",
-    "character": "Bertie",
-    "book": "The Inimitable Jeeves",
-    "year": 1923,
-    "format": "dialogue",
-    "setup": "Bertie, attempting to counsel his oldest friend Bingo Little:",
-    "dialogue_response": {
-      "text": "I know, Bertie. And yet it keeps happening.",
-      "character": "Bingo"
-    },
-    "tags": [
-      "dialogue",
-      "Bertie",
-      "Bingo",
-      "love",
-      "romance"
-    ]
-  },
-  {
-    "id": 35,
-    "text": "Gussie Fink-Nottle was a man who devoted his life to the study of the newt in all its facets and ramifications.",
-    "character": "Narrator",
-    "book": "Right Ho, Jeeves",
-    "year": 1934,
-    "format": "character_spotlight",
-    "setup": null,
-    "dialogue_response": null,
-    "tags": [
-      "character_spotlight",
-      "Gussie",
-      "newts",
-      "nature"
-    ]
-  },
-  {
-    "id": 36,
-    "text": "Aunt Dahlia is the one decent aunt left to me — a large, hearty woman who hunts and shoots and is a bit free with the language but fundamentally sound.",
-    "character": "Bertie",
-    "book": "Right Ho, Jeeves",
-    "year": 1934,
-    "format": "character_spotlight",
-    "setup": null,
-    "dialogue_response": null,
-    "tags": [
-      "character_spotlight",
-      "Aunt Dahlia",
-      "Bertie",
-      "aunts"
-    ]
-  },
-  {
-    "id": 37,
-    "text": "Madeleine Bassett held the view that the stars were God's daisy chain, and cried when she saw a dead kitten. I had never met anyone like her before, and felt I could readily get on without meeting anyone like her again.",
-    "character": "Bertie",
-    "book": "Right Ho, Jeeves",
-    "year": 1934,
-    "format": "character_spotlight",
-    "setup": null,
-    "dialogue_response": null,
-    "tags": [
-      "character_spotlight",
-      "Madeleine Bassett",
-      "Bertie",
-      "romance"
     ]
   },
   {
@@ -658,22 +412,6 @@
     ]
   },
   {
-    "id": 42,
-    "text": "She uttered a sound rather like an elephant taking its foot out of a mud hole in a Burmese teak forest.",
-    "character": "Bertie",
-    "book": "Right Ho, Jeeves",
-    "year": 1934,
-    "format": "simile",
-    "setup": null,
-    "dialogue_response": null,
-    "tags": [
-      "simile",
-      "Bertie",
-      "Aunt Dahlia",
-      "sound"
-    ]
-  },
-  {
     "id": 43,
     "text": "Like so many substantial Americans, he had married young and kept on marrying, springing from blonde to blonde like the chamois of the Alps leaping from crag to crag.",
     "character": "Narrator",
@@ -722,10 +460,10 @@
   },
   {
     "id": 46,
-    "text": "My Uncle George discovered that alcohol was a food well in advance of modern medical thought.",
+    "text": "It was my Uncle George who discovered that alcohol was a food well in advance of modern medical thought.",
     "character": "Bertie",
-    "book": "Right Ho, Jeeves",
-    "year": 1934,
+    "book": "The Inimitable Jeeves",
+    "year": 1923,
     "format": "setup_quote",
     "setup": "Bertie, on his family's pioneering contribution to nutritional science:",
     "dialogue_response": null,
@@ -734,7 +472,11 @@
       "Uncle George",
       "alcohol",
       "medicine"
-    ]
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "The Delayed Exit of Claude and Eustace"
+    }
   },
   {
     "id": 47,
@@ -754,10 +496,10 @@
   },
   {
     "id": 48,
-    "text": "Jeeves, what do ties matter at a time like this?",
+    "text": "What do ties matter, Jeeves, at a time like this?",
     "character": "Bertie",
-    "book": "The Code of the Woosters",
-    "year": 1938,
+    "book": "Very Good, Jeeves",
+    "year": 1930,
     "format": "dialogue",
     "setup": "On whether sartorial standards may be relaxed during a crisis:",
     "dialogue_response": {
@@ -770,7 +512,11 @@
       "Bertie",
       "ties",
       "fashion"
-    ]
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "Jeeves and the Impending Doom"
+    }
   },
   {
     "id": 49,
@@ -793,45 +539,6 @@
     ]
   },
   {
-    "id": 50,
-    "text": "Bertie, you are a fathead. An incredible ass.",
-    "character": "Aunt Agatha",
-    "book": "The Inimitable Jeeves",
-    "year": 1923,
-    "format": "dialogue",
-    "setup": "Aunt Agatha, delivering her annual assessment of Bertie's character:",
-    "dialogue_response": {
-      "text": "Yes, Aunt Agatha.",
-      "character": "Bertie"
-    },
-    "tags": [
-      "dialogue",
-      "Aunt Agatha",
-      "Bertie",
-      "fathead"
-    ]
-  },
-  {
-    "id": 51,
-    "text": "Jeeves, I want you to approach this matter with an open mind.",
-    "character": "Bertie",
-    "book": "Right Ho, Jeeves",
-    "year": 1934,
-    "format": "dialogue",
-    "setup": "Bertie, softening up the resistance before presenting his plan:",
-    "dialogue_response": {
-      "text": "I shall endeavour to do so, sir, though I confess the effort presents certain difficulties.",
-      "character": "Jeeves"
-    },
-    "tags": [
-      "dialogue",
-      "Jeeves",
-      "Bertie",
-      "plans",
-      "open mind"
-    ]
-  },
-  {
     "id": 52,
     "text": "Jeeves, I have a feeling that Fate is against me.",
     "character": "Bertie",
@@ -849,55 +556,6 @@
       "Bertie",
       "fate",
       "crisis"
-    ]
-  },
-  {
-    "id": 53,
-    "text": "Aunt Dahlia is the one aunt I can put up with. She hunts — or did when younger — and the effect of a life in the saddle has given her a carrying sort of voice that can be heard from a considerable distance.",
-    "character": "Bertie",
-    "book": "Right Ho, Jeeves",
-    "year": 1934,
-    "format": "character_spotlight",
-    "setup": null,
-    "dialogue_response": null,
-    "tags": [
-      "character_spotlight",
-      "Aunt Dahlia",
-      "Bertie",
-      "voice",
-      "hunting"
-    ]
-  },
-  {
-    "id": 54,
-    "text": "Gussie Fink-Nottle is a man who, having devoted his life to the study of the newt, has not always found the social graces coming naturally.",
-    "character": "Bertie",
-    "book": "Right Ho, Jeeves",
-    "year": 1934,
-    "format": "character_spotlight",
-    "setup": null,
-    "dialogue_response": null,
-    "tags": [
-      "character_spotlight",
-      "Gussie Fink-Nottle",
-      "Bertie",
-      "newts"
-    ]
-  },
-  {
-    "id": 55,
-    "text": "Tuppy Glossop is the sort of chap who, given a delicate situation, can be relied upon to select the most injurious course of action available and pursue it with enthusiasm.",
-    "character": "Bertie",
-    "book": "Right Ho, Jeeves",
-    "year": 1934,
-    "format": "character_spotlight",
-    "setup": null,
-    "dialogue_response": null,
-    "tags": [
-      "character_spotlight",
-      "Tuppy Glossop",
-      "Bertie",
-      "blundering"
     ]
   },
   {
@@ -934,22 +592,6 @@
     ]
   },
   {
-    "id": 58,
-    "text": "The fascination of shooting as a sport depends almost wholly on whether you are at the right or wrong end of the gun.",
-    "character": "Narrator",
-    "book": "The Adventures of Sally",
-    "year": 1922,
-    "format": "situation",
-    "setup": "On the matter of field sports:",
-    "dialogue_response": null,
-    "tags": [
-      "situation",
-      "shooting",
-      "sport",
-      "perspective"
-    ]
-  },
-  {
     "id": 59,
     "text": "Jeeves is always right. This is not a conclusion I have reached lightly. It is the fruit of long and frequently painful experience.",
     "character": "Bertie",
@@ -982,22 +624,6 @@
     ]
   },
   {
-    "id": 61,
-    "text": "I could see that Fate had been getting the short end of it from the start and was in no mood to make allowances for human frailty.",
-    "character": "Bertie",
-    "book": "Right Ho, Jeeves",
-    "year": 1934,
-    "format": "situation",
-    "setup": "Bertie, surveying the wreckage of his latest scheme:",
-    "dialogue_response": null,
-    "tags": [
-      "situation",
-      "Bertie",
-      "fate",
-      "schemes"
-    ]
-  },
-  {
     "id": 62,
     "text": "I just sit at a typewriter and curse a bit.",
     "character": "Pelham Grenville Wodehouse",
@@ -1011,23 +637,6 @@
       "Wodehouse",
       "writing",
       "meta"
-    ]
-  },
-  {
-    "id": 63,
-    "text": "An author who expects results from a first novel is in a position of a man who drops a rose petal down the Grand Canyon of Arizona and listens for the echo.",
-    "character": "Pelham Grenville Wodehouse",
-    "book": "Performing Flea",
-    "year": 1953,
-    "format": "wildcard",
-    "setup": "Wodehouse, on the expectations appropriate to a debut novelist:",
-    "dialogue_response": null,
-    "tags": [
-      "wildcard",
-      "Wodehouse",
-      "writing",
-      "publishing",
-      "humility"
     ]
   },
   {
