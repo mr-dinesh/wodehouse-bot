@@ -1080,5 +1080,1705 @@
       "inexactitude",
       "wisdom"
     ]
+  },
+  {
+    "id": 67,
+    "text": "She has an eye like a man-eating fish, and she has got moral suasion down to a fine point.",
+    "character": "Narrator",
+    "book": "The Man with Two Left Feet",
+    "year": 1917,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "Extricating Young Gussie"
+    }
+  },
+  {
+    "id": 68,
+    "text": "I was feeling like a badly wrapped brown-paper parcel.",
+    "character": "Narrator",
+    "book": "The Man with Two Left Feet",
+    "year": 1917,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "Extricating Young Gussie"
+    }
+  },
+  {
+    "id": 69,
+    "text": "He was looking anxious and worried, like a man who has done the murder all right but can’t think what the deuce to do with the body.",
+    "character": "Narrator",
+    "book": "My Man Jeeves",
+    "year": 1919,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "Leave It to Jeeves"
+    }
+  },
+  {
+    "id": 70,
+    "text": "Jeeves trickled in with the tray, like some silent stream meandering over its mossy bed; and I saw daylight.",
+    "character": "Narrator",
+    "book": "My Man Jeeves",
+    "year": 1919,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "The Aunt and the Sluggard"
+    }
+  },
+  {
+    "id": 71,
+    "text": "It made me feel as if I were something the dog had brought in and intended to bury later on, when he had time.",
+    "character": "Narrator",
+    "book": "My Man Jeeves",
+    "year": 1919,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "The Aunt and the Sluggard"
+    }
+  },
+  {
+    "id": 72,
+    "text": "She was still bolt upright on the edge of her chair, gripping her umbrella like a hammer-thrower.",
+    "character": "Narrator",
+    "book": "My Man Jeeves",
+    "year": 1919,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "The Aunt and the Sluggard"
+    }
+  },
+  {
+    "id": 73,
+    "text": "I felt as if I had stepped on the place where the last stair ought to have been, but wasn’t.",
+    "character": "Narrator",
+    "book": "Carry On, Jeeves",
+    "year": 1925,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "Jeeves Takes Charge"
+    }
+  },
+  {
+    "id": 74,
+    "text": "She spoke as if she belonged to an anti-sausage society or a league for the suppression of eggs.",
+    "character": "Narrator",
+    "book": "My Man Jeeves",
+    "year": 1919,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "Jeeves and the Unbidden Guest"
+    }
+  },
+  {
+    "id": 75,
+    "text": "There was something sort of bleak about her tone, rather as if she had swallowed an east wind.",
+    "character": "Narrator",
+    "book": "My Man Jeeves",
+    "year": 1919,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "Jeeves and the Unbidden Guest"
+    }
+  },
+  {
+    "id": 76,
+    "text": "He lugged them out of the drawer as if he were a vegetarian fishing a caterpillar out of the salad.",
+    "character": "Narrator",
+    "book": "The Inimitable Jeeves",
+    "year": 1923,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "Jeeves and the Chump Cyril"
+    }
+  },
+  {
+    "id": 77,
+    "text": "He started to get pink in the ears, and then in the nose, and then in the cheeks, till in about a quarter of a minute he looked pretty much like an explosion in a tomato cannery on a sunset evening.",
+    "character": "Narrator",
+    "book": "The Inimitable Jeeves",
+    "year": 1923,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "Jeeves and the Chump Cyril"
+    }
+  },
+  {
+    "id": 78,
+    "text": "Old Bittlesham quivered from head to foot like a poleaxed blancmange.",
+    "character": "Narrator",
+    "book": "The Inimitable Jeeves",
+    "year": 1923,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "Comrade Bingo"
+    }
+  },
+  {
+    "id": 79,
+    "text": "Jeeves coughed one soft, low, gentle cough like a sheep with a blade of grass stuck in its throat, and then stood gazing serenely at the landscape.",
+    "character": "Jeeves",
+    "book": "The Inimitable Jeeves",
+    "year": 1923,
+    "format": "character_spotlight",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "The Great Sermon Handicap"
+    }
+  },
+  {
+    "id": 80,
+    "text": "He sagged from the waist upwards, as if he had been filleted.",
+    "character": "Narrator",
+    "book": "The Inimitable Jeeves",
+    "year": 1923,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "The Metropolitan Touch"
+    }
+  },
+  {
+    "id": 81,
+    "text": "Honoria, you see, is one of those robust, dynamic girls with the muscles of a welterweight and a laugh like a squadron of cavalry charging over a tin bridge.",
+    "character": "Narrator",
+    "book": "Carry On, Jeeves",
+    "year": 1925,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "The Rummy Affair of Old Biffy"
+    }
+  },
+  {
+    "id": 82,
+    "text": "He has an enormous bald head, all the hair which ought to be on it seeming to have run into his eyebrows, and his eyes go through you like a couple of Death Rays.",
+    "character": "Narrator",
+    "book": "Carry On, Jeeves",
+    "year": 1925,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "The Rummy Affair of Old Biffy"
+    }
+  },
+  {
+    "id": 83,
+    "text": "‘I’m a ruined man,’ said Sippy, looking like a poached egg.",
+    "character": "Narrator",
+    "book": "Carry On, Jeeves",
+    "year": 1925,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "Without the Option"
+    }
+  },
+  {
+    "id": 84,
+    "text": "It is a peculiar thing in life that the people you most particularly want to edge away from always seem to cluster round like a poultice.",
+    "character": "Narrator",
+    "book": "Carry On, Jeeves",
+    "year": 1925,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "Without the Option"
+    }
+  },
+  {
+    "id": 85,
+    "text": "He looked haggard and careworn, like a Borgia who had suddenly remembered that he had forgotten to shove cyanide in the consommé, and the dinner-gong due any moment.",
+    "character": "Narrator",
+    "book": "Carry On, Jeeves",
+    "year": 1925,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "Clustering Round Young Bingo"
+    }
+  },
+  {
+    "id": 86,
+    "text": "‘Yes, sir,’ said Jeeves, in a low, cold voice, as if he had been bitten in the leg by a personal friend.",
+    "character": "Jeeves",
+    "book": "Carry On, Jeeves",
+    "year": 1925,
+    "format": "character_spotlight",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "Clustering Round Young Bingo"
+    }
+  },
+  {
+    "id": 87,
+    "text": "Bingo uttered a stricken woofle like a bulldog that has been refused cake.",
+    "character": "Narrator",
+    "book": "Very Good, Jeeves",
+    "year": 1930,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "Jeeves and the Impending Doom"
+    }
+  },
+  {
+    "id": 88,
+    "text": "She looked like an aunt who has just bitten into a bad oyster.",
+    "character": "Narrator",
+    "book": "Right Ho, Jeeves",
+    "year": 1934,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/right-ho-jeeves",
+      "story": null
+    }
+  },
+  {
+    "id": 89,
+    "text": "He now looked like a deader fish, one of last year’s, cast up on some lonely beach and left there at the mercy of the wind and tides.",
+    "character": "Narrator",
+    "book": "Right Ho, Jeeves",
+    "year": 1934,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/right-ho-jeeves",
+      "story": null
+    }
+  },
+  {
+    "id": 90,
+    "text": "She wrinkles her nose at me as if I were a drain that had got out of order.",
+    "character": "Narrator",
+    "book": "Right Ho, Jeeves",
+    "year": 1934,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/right-ho-jeeves",
+      "story": null
+    }
+  },
+  {
+    "id": 91,
+    "text": "He barked raspingly, as if he were having trouble with the tonsils of the soul.",
+    "character": "Narrator",
+    "book": "Right Ho, Jeeves",
+    "year": 1934,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/right-ho-jeeves",
+      "story": null
+    }
+  },
+  {
+    "id": 92,
+    "text": "Then he rose and began to pace the room in an overwrought sort of way, like a zoo lion who has heard the dinner-gong go and is hoping the keeper won’t forget him in the general distribution.",
+    "character": "Narrator",
+    "book": "Right Ho, Jeeves",
+    "year": 1934,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/right-ho-jeeves",
+      "story": null
+    }
+  },
+  {
+    "id": 93,
+    "text": "You can’t expect an empty aunt to beam like a full aunt.",
+    "character": "Narrator",
+    "book": "Right Ho, Jeeves",
+    "year": 1934,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/right-ho-jeeves",
+      "story": null
+    }
+  },
+  {
+    "id": 94,
+    "text": "I clutched at it like a drowning man at a straw hat.",
+    "character": "Narrator",
+    "book": "Right Ho, Jeeves",
+    "year": 1934,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/right-ho-jeeves",
+      "story": null
+    }
+  },
+  {
+    "id": 95,
+    "text": "I happened to be biting on a slice of apple in my fruit salad at the moment, and it sounded as if Carnera had jumped off the top of the Eiffel Tower on to a cucumber frame.",
+    "character": "Narrator",
+    "book": "Right Ho, Jeeves",
+    "year": 1934,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/right-ho-jeeves",
+      "story": null
+    }
+  },
+  {
+    "id": 96,
+    "text": "She looked like a tomato struggling for self-expression.",
+    "character": "Narrator",
+    "book": "Right Ho, Jeeves",
+    "year": 1934,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/right-ho-jeeves",
+      "story": null
+    }
+  },
+  {
+    "id": 97,
+    "text": "An eerie stillness seemed to envelop the room like a linseed poultice.",
+    "character": "Narrator",
+    "book": "Right Ho, Jeeves",
+    "year": 1934,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/right-ho-jeeves",
+      "story": null
+    }
+  },
+  {
+    "id": 98,
+    "text": "It was as if someone had mentioned spaghetti to the relict of an Italian organ-grinder.",
+    "character": "Narrator",
+    "book": "Right Ho, Jeeves",
+    "year": 1934,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/right-ho-jeeves",
+      "story": null
+    }
+  },
+  {
+    "id": 99,
+    "text": "He just seems to float from Spot A to Spot B like some form of gas.",
+    "character": "Narrator",
+    "book": "Right Ho, Jeeves",
+    "year": 1934,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/right-ho-jeeves",
+      "story": null
+    }
+  },
+  {
+    "id": 100,
+    "text": "I saw her whisper to the Bassett, who sat on her right, and the Bassett nodded sadly and looked like a fairy about to shed a tear and add another star to the Milky Way.",
+    "character": "Narrator",
+    "book": "Right Ho, Jeeves",
+    "year": 1934,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/right-ho-jeeves",
+      "story": null
+    }
+  },
+  {
+    "id": 101,
+    "text": "Somewhere out of sight a kettle bubbled in an undertone, like a whispering pessimist.",
+    "character": "Narrator",
+    "book": "A Damsel in Distress",
+    "year": 1919,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/a-damsel-in-distress",
+      "story": null
+    }
+  },
+  {
+    "id": 102,
+    "text": "An X-ray photograph of your liver would show something that looked like a crumpled oak-leaf studded with hobnails.",
+    "character": "Narrator",
+    "book": "A Damsel in Distress",
+    "year": 1919,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/a-damsel-in-distress",
+      "story": null
+    }
+  },
+  {
+    "id": 103,
+    "text": "I married her myself last Wednesday,’ said Lord Marshmoreton, and disappeared like a diving duck.",
+    "character": "Narrator",
+    "book": "A Damsel in Distress",
+    "year": 1919,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/a-damsel-in-distress",
+      "story": null
+    }
+  },
+  {
+    "id": 104,
+    "text": "Life is like some crazy machine that is always going either too slow or too fast.",
+    "character": "Narrator",
+    "book": "A Damsel in Distress",
+    "year": 1919,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/a-damsel-in-distress",
+      "story": null
+    }
+  },
+  {
+    "id": 105,
+    "text": "Long as the members of Wood Hills Literary Society were on brain, they were short on looks, and, to Cuthbert’s excited eye, Adeline Smethurst stood out like a jewel in a pile of coke.",
+    "character": "Narrator",
+    "book": "The Clicking of Cuthbert",
+    "year": 1922,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/golf-stories",
+      "story": "The Clicking of Cuthbert"
+    }
+  },
+  {
+    "id": 106,
+    "text": "‘Miss Somerset—’ he began, stuttering with emotion like an imperfectly-corked bottle of ginger-beer.",
+    "character": "Narrator",
+    "book": "The Clicking of Cuthbert",
+    "year": 1922,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/golf-stories",
+      "story": "Sundered Hearts"
+    }
+  },
+  {
+    "id": 107,
+    "text": "But put me in front of Celia Tennant, and I simply make a sort of gurgling noise like a sheep with the botts.",
+    "character": "Narrator",
+    "book": "The Clicking of Cuthbert",
+    "year": 1922,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/golf-stories",
+      "story": "The Salvation of George Mackintosh"
+    }
+  },
+  {
+    "id": 108,
+    "text": "One of the patients is zigzagging about the fairway like a liner pursued by submarines.",
+    "character": "Narrator",
+    "book": "The Clicking of Cuthbert",
+    "year": 1922,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/golf-stories",
+      "story": "Ordeal by Golf"
+    }
+  },
+  {
+    "id": 109,
+    "text": "For quite half a minute he stood over his ball, pawing at it with his driving-iron like a cat investigating a tortoise.",
+    "character": "Narrator",
+    "book": "The Clicking of Cuthbert",
+    "year": 1922,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/golf-stories",
+      "story": "Ordeal by Golf"
+    }
+  },
+  {
+    "id": 110,
+    "text": "Except to the eye of love, it looked like a skinned poached egg.",
+    "character": "Narrator",
+    "book": "The Clicking of Cuthbert",
+    "year": 1922,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/golf-stories",
+      "story": "The Rough Stuff"
+    }
+  },
+  {
+    "id": 111,
+    "text": "He had gone through the entire menagerie like a bullet through a cream puff.",
+    "character": "Narrator",
+    "book": "The Heart of a Goof",
+    "year": 1926,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/golf-stories",
+      "story": "The Heart of a Goof"
+    }
+  },
+  {
+    "id": 112,
+    "text": "The sky had turned a sullen grey, and faraway thunder muttered faintly, like an impatient golfer held up on the tee by a slow foursome.",
+    "character": "Narrator",
+    "book": "The Heart of a Goof",
+    "year": 1926,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/golf-stories",
+      "story": "The Purification of Rodney Spelvin"
+    }
+  },
+  {
+    "id": 113,
+    "text": "When I introduced you, you behaved—you will forgive an old friend for criticizing—you behaved a little like a stuffed frog with laryngitis.",
+    "character": "Narrator",
+    "book": "The Heart of a Goof",
+    "year": 1926,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/golf-stories",
+      "story": "Chester Forgets Himself"
+    }
+  },
+  {
+    "id": 114,
+    "text": "Moreover, Agnes Flack had finished tying her shoelace, and was making for them across the turf like a mastodon striding over some prehistoric plain.",
+    "character": "Narrator",
+    "book": "Mr. Mulliner Speaking",
+    "year": 1929,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/golf-stories",
+      "story": "Those in Peril on the Tee"
+    }
+  },
+  {
+    "id": 115,
+    "text": "Agnes emitted another laugh like a steam-riveter at work.",
+    "character": "Narrator",
+    "book": "Mr. Mulliner Speaking",
+    "year": 1929,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/golf-stories",
+      "story": "Those in Peril on the Tee"
+    }
+  },
+  {
+    "id": 116,
+    "text": "To Ferdinand’s fevered eye he looked like a Greek god, and his inferiority complex began to exhibit symptoms of elephantiasis.",
+    "character": "Narrator",
+    "book": "The Heart of a Goof",
+    "year": 1926,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/golf-stories",
+      "story": "The Heart of a Goof"
+    }
+  },
+  {
+    "id": 117,
+    "text": "He coughed three times, like a horse who, in addition to a secret sorrow, had contracted asthma.",
+    "character": "Narrator",
+    "book": "Indiscretions of Archie",
+    "year": 1921,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/indiscretions-of-archie",
+      "story": null
+    }
+  },
+  {
+    "id": 118,
+    "text": "Beneath a rugged exterior I hide a brain like a buzz saw.",
+    "character": "Archie Moffam",
+    "book": "Indiscretions of Archie",
+    "year": 1921,
+    "format": "character_spotlight",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/indiscretions-of-archie",
+      "story": null
+    }
+  },
+  {
+    "id": 119,
+    "text": "The headwaiter began to drift up like a bank of fog, and the Sausage Chappie returned to his professional duties.",
+    "character": "Narrator",
+    "book": "Indiscretions of Archie",
+    "year": 1921,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/indiscretions-of-archie",
+      "story": null
+    }
+  },
+  {
+    "id": 120,
+    "text": "‘Hallo, old bean,’ he said, as the newcomer, radiating good will and bonhomie, arrived at the table and hung over it like a noonday sun.",
+    "character": "Narrator",
+    "book": "Indiscretions of Archie",
+    "year": 1921,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/indiscretions-of-archie",
+      "story": null
+    }
+  },
+  {
+    "id": 121,
+    "text": "‘Mother’s Knee,’ it will be remembered, went through the world like a pestilence.",
+    "character": "Narrator",
+    "book": "Indiscretions of Archie",
+    "year": 1921,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/indiscretions-of-archie",
+      "story": null
+    }
+  },
+  {
+    "id": 122,
+    "text": "She trilled like a thrush, or a linnet, or any bird that goes in largely for trilling.",
+    "character": "Narrator",
+    "book": "Indiscretions of Archie",
+    "year": 1921,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/indiscretions-of-archie",
+      "story": null
+    }
+  },
+  {
+    "id": 123,
+    "text": "His tastes were quiet and restrained, and it is not too much to say that the Wigmore Venus hit him behind the ear like a stuffed eel-skin.",
+    "character": "Narrator",
+    "book": "Indiscretions of Archie",
+    "year": 1921,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/indiscretions-of-archie",
+      "story": null
+    }
+  },
+  {
+    "id": 124,
+    "text": "Keeble uttered a yelp like a pinched Pomeranian.",
+    "character": "Narrator",
+    "book": "Leave It to Psmith",
+    "year": 1923,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/leave-it-to-psmith",
+      "story": null
+    }
+  },
+  {
+    "id": 125,
+    "text": "Blandings Castle dozed in the midsummer heat like a Palace of Sleep.",
+    "character": "Narrator",
+    "book": "Leave It to Psmith",
+    "year": 1923,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/leave-it-to-psmith",
+      "story": null
+    }
+  },
+  {
+    "id": 126,
+    "text": "He sidled up, looking like a well-dressed sheep.",
+    "character": "Narrator",
+    "book": "Leave It to Psmith",
+    "year": 1923,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/leave-it-to-psmith",
+      "story": null
+    }
+  },
+  {
+    "id": 127,
+    "text": "We must remind ourselves that it is Baxter’s misfortune rather than his fault that he looks like a dyspeptic lizard.’",
+    "character": "Psmith",
+    "book": "Leave It to Psmith",
+    "year": 1923,
+    "format": "character_spotlight",
+    "setup": "On the Efficient Baxter:",
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/leave-it-to-psmith",
+      "story": null
+    }
+  },
+  {
+    "id": 128,
+    "text": "A depressing musty scent pervaded the place, as if a cheese had recently died there in painful circumstances.",
+    "character": "Narrator",
+    "book": "Leave It to Psmith",
+    "year": 1923,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/leave-it-to-psmith",
+      "story": null
+    }
+  },
+  {
+    "id": 129,
+    "text": "It was only some half-hour since luncheon had finished, but already he was in the library surrounded by large books like a sea-beast among rocks.",
+    "character": "Narrator",
+    "book": "Leave It to Psmith",
+    "year": 1923,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/leave-it-to-psmith",
+      "story": null
+    }
+  },
+  {
+    "id": 130,
+    "text": "Trees bobbed up and down, hedgerows shimmied like a Broadway chorus; and from out of the midst of the whirling countryside a voice spoke.",
+    "character": "Narrator",
+    "book": "Leave It to Psmith",
+    "year": 1923,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/leave-it-to-psmith",
+      "story": null
+    }
+  },
+  {
+    "id": 131,
+    "text": "An agreeable scent of bacon floated over the scene like a benediction.",
+    "character": "Narrator",
+    "book": "Leave It to Psmith",
+    "year": 1923,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/leave-it-to-psmith",
+      "story": null
+    }
+  },
+  {
+    "id": 132,
+    "text": "He placed the letter on the pile beside his plate; and, having decapitated an egg, peered sharply into its interior as if hoping to surprise guilty secrets.",
+    "character": "Narrator",
+    "book": "Leave It to Psmith",
+    "year": 1923,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/leave-it-to-psmith",
+      "story": null
+    }
+  },
+  {
+    "id": 133,
+    "text": "He was a kindly man with moth-eaten whiskers and an eye like a meditative codfish.",
+    "character": "Narrator",
+    "book": "Meet Mr. Mulliner",
+    "year": 1927,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/mr-mulliner-stories",
+      "story": "The Truth About George"
+    }
+  },
+  {
+    "id": 134,
+    "text": "She was leaning against the rail of a yacht that lay at its moorings some forty yards away; and, as he beheld her, Lancelot’s heart leaped like a young gherkin in the boiling-vat.",
+    "character": "Narrator",
+    "book": "Meet Mr. Mulliner",
+    "year": 1927,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/mr-mulliner-stories",
+      "story": "Came the Dawn"
+    }
+  },
+  {
+    "id": 135,
+    "text": "The general’s eyes were piercing him through and through, and every moment he felt more like a sheep that has had the misfortune to encounter a potted meat manufacturer.",
+    "character": "Narrator",
+    "book": "Meet Mr. Mulliner",
+    "year": 1927,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/mr-mulliner-stories",
+      "story": "The Bishop’s Move"
+    }
+  },
+  {
+    "id": 136,
+    "text": "She gazed at Frederick as if he were the smell of onions, and she did not say a word.",
+    "character": "Narrator",
+    "book": "Meet Mr. Mulliner",
+    "year": 1927,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/mr-mulliner-stories",
+      "story": "Portrait of a Disciplinarian"
+    }
+  },
+  {
+    "id": 137,
+    "text": "A fellow,’ said the bishop bitterly, ‘who bleats like a sheep and doesn’t know an alb from a reredos.’",
+    "character": "Narrator",
+    "book": "Meet Mr. Mulliner",
+    "year": 1927,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/mr-mulliner-stories",
+      "story": "The Bishop’s Move"
+    }
+  },
+  {
+    "id": 138,
+    "text": "Judging by the weekly books, you eat like a starving Eskimo, and yet you don’t put on weight.",
+    "character": "Narrator",
+    "book": "Meet Mr. Mulliner",
+    "year": 1927,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/mr-mulliner-stories",
+      "story": "A Slice of Life"
+    }
+  },
+  {
+    "id": 139,
+    "text": "Pett, on his side, receiving her cold glance squarely between the eyes, felt as if he were being disembowelled by a clumsy amateur.",
+    "character": "Narrator",
+    "book": "Piccadilly Jim",
+    "year": 1917,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/piccadilly-jim",
+      "story": null
+    }
+  },
+  {
+    "id": 140,
+    "text": "He sidled in a circuitous manner towards a distant chair, and, having lowered himself into it, kept perfectly still, pretending to be dead, like an opossum.",
+    "character": "Narrator",
+    "book": "Piccadilly Jim",
+    "year": 1917,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/piccadilly-jim",
+      "story": null
+    }
+  },
+  {
+    "id": 141,
+    "text": "She was sitting so stiffly upright on a hard chair and had so much the appearance of having been hewn from the living rock that every time she opened her mouth it was as if a statue had spoken.",
+    "character": "Narrator",
+    "book": "Piccadilly Jim",
+    "year": 1917,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/piccadilly-jim",
+      "story": null
+    }
+  },
+  {
+    "id": 142,
+    "text": "Jimmy clove the crowd like a one-man flying-wedge.",
+    "character": "Narrator",
+    "book": "Piccadilly Jim",
+    "year": 1917,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/piccadilly-jim",
+      "story": null
+    }
+  },
+  {
+    "id": 143,
+    "text": "I love him like a brother, but his dome is of ivory.",
+    "character": "Narrator",
+    "book": "Piccadilly Jim",
+    "year": 1917,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/piccadilly-jim",
+      "story": null
+    }
+  },
+  {
+    "id": 144,
+    "text": "Miss Trimble bowled over the grand manner as if it had been a small fowl and she an automobile.",
+    "character": "Narrator",
+    "book": "Piccadilly Jim",
+    "year": 1917,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/piccadilly-jim",
+      "story": null
+    }
+  },
+  {
+    "id": 145,
+    "text": "Through the opening the dog Aida, rejoicing in the removal of the obstacle, raced like a fur muff mysteriously endowed with legs and a tongue.",
+    "character": "Narrator",
+    "book": "Piccadilly Jim",
+    "year": 1917,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/piccadilly-jim",
+      "story": null
+    }
+  },
+  {
+    "id": 146,
+    "text": "Conversation ceased as if it had been turned off with a tap.",
+    "character": "Narrator",
+    "book": "Piccadilly Jim",
+    "year": 1917,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/piccadilly-jim",
+      "story": null
+    }
+  },
+  {
+    "id": 147,
+    "text": "Psmith’s attitude towards the slings and arrows of outrageous Fortune was to regard them with a bland smile, as if they were part of an entertainment got up for his express benefit.",
+    "character": "Psmith",
+    "book": "Psmith in the City",
+    "year": 1910,
+    "format": "character_spotlight",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/psmith-in-the-city",
+      "story": null
+    }
+  },
+  {
+    "id": 148,
+    "text": "Bickersdyke passed up the aisle and into his room like an east wind.",
+    "character": "Narrator",
+    "book": "Psmith in the City",
+    "year": 1910,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/psmith-in-the-city",
+      "story": null
+    }
+  },
+  {
+    "id": 149,
+    "text": "He always spoke as if he were competing against a high wind.",
+    "character": "Narrator",
+    "book": "Psmith in the City",
+    "year": 1910,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/psmith-in-the-city",
+      "story": null
+    }
+  },
+  {
+    "id": 150,
+    "text": "It was as if one had diverted some terrific electric current which should have been controlling a vast system of machinery, and turned it on to annihilate a black-beetle.",
+    "character": "Narrator",
+    "book": "Psmith in the City",
+    "year": 1910,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/psmith-in-the-city",
+      "story": null
+    }
+  },
+  {
+    "id": 151,
+    "text": "He eyed Psmith for a moment like an elderly basilisk, then looked back at the ceiling again.",
+    "character": "Narrator",
+    "book": "Psmith in the City",
+    "year": 1910,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/psmith-in-the-city",
+      "story": null
+    }
+  },
+  {
+    "id": 152,
+    "text": "‘Nothing,’ agreed Psmith, ‘except to make a noise like a hoop and roll away.’",
+    "character": "Psmith",
+    "book": "Psmith, Journalist",
+    "year": 1915,
+    "format": "character_spotlight",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/psmith-journalist",
+      "story": null
+    }
+  },
+  {
+    "id": 153,
+    "text": "Not ordinarily noisy, like a ton of coal falling on to a sheet of tin, but really noisy.",
+    "character": "Narrator",
+    "book": "Psmith, Journalist",
+    "year": 1915,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/psmith-journalist",
+      "story": null
+    }
+  },
+  {
+    "id": 154,
+    "text": "To an outside spectator he would have seemed rather like a very well-dressed Daniel introduced into a den of singularly irritable lions.",
+    "character": "Narrator",
+    "book": "Psmith, Journalist",
+    "year": 1915,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/psmith-journalist",
+      "story": null
+    }
+  },
+  {
+    "id": 155,
+    "text": "He looked like a man who has a favourite aunt in Poughkeepsie, and is worried about her asthma.",
+    "character": "Narrator",
+    "book": "The Small Bachelor",
+    "year": 1927,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/the-small-bachelor",
+      "story": null
+    }
+  },
+  {
+    "id": 156,
+    "text": "It was an eye that, like a thermos flask, could be alternately extremely hot and intensely cold.",
+    "character": "Narrator",
+    "book": "The Small Bachelor",
+    "year": 1927,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/the-small-bachelor",
+      "story": null
+    }
+  },
+  {
+    "id": 157,
+    "text": "She recognised him immediately: and, strong woman though she was, wilted like a snail that has just received a handful of salt between the eyes.",
+    "character": "Narrator",
+    "book": "The Small Bachelor",
+    "year": 1927,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/the-small-bachelor",
+      "story": null
+    }
+  },
+  {
+    "id": 158,
+    "text": "He walked apprehensively, like a cat that expects a half-brick.",
+    "character": "Narrator",
+    "book": "The Small Bachelor",
+    "year": 1927,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/the-small-bachelor",
+      "story": null
+    }
+  },
+  {
+    "id": 159,
+    "text": "With the soup, someone who looked like a cartoon of Capital in a Socialistic paper said he was glad to see that Westinghouse Common were buoyant again.",
+    "character": "Narrator",
+    "book": "The Small Bachelor",
+    "year": 1927,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/the-small-bachelor",
+      "story": null
+    }
+  },
+  {
+    "id": 160,
+    "text": "Goes through his master’s clothes like a jealous wife.’",
+    "character": "Narrator",
+    "book": "The Small Bachelor",
+    "year": 1927,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/the-small-bachelor",
+      "story": null
+    }
+  },
+  {
+    "id": 161,
+    "text": "He seemed to shrink into his mackintosh like a snail surprised while eating lettuce.",
+    "character": "Narrator",
+    "book": "Ukridge",
+    "year": 1924,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/ukridge-stories",
+      "story": "Ukridge’s Dog College"
+    }
+  },
+  {
+    "id": 162,
+    "text": "One hand was under his head; the other, hanging down to the floor, looked like a strayed ham congealed into stone.",
+    "character": "Narrator",
+    "book": "Ukridge",
+    "year": 1924,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/ukridge-stories",
+      "story": "The Début of Battling Billson"
+    }
+  },
+  {
+    "id": 163,
+    "text": "‘Why,’ I said, ‘are you looking at me like a fish with lung-trouble?’",
+    "character": "Narrator",
+    "book": "Ukridge",
+    "year": 1924,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/ukridge-stories",
+      "story": "First Aid for Dora"
+    }
+  },
+  {
+    "id": 164,
+    "text": "This was because there is so much of Ukridge and he takes Fate’s blows so hardly that when anything goes wrong his gloom seems to fill a room like a fog.",
+    "character": "Narrator",
+    "book": "Ukridge",
+    "year": 1924,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/ukridge-stories",
+      "story": "The Exit of Battling Billson"
+    }
+  },
+  {
+    "id": 165,
+    "text": "In silence he shed shirt, trousers, shoes, and collar, parting from them as if they were old friends whom he never expected to see again.",
+    "character": "Narrator",
+    "book": "Ukridge",
+    "year": 1924,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/ukridge-stories",
+      "story": "The Exit of Battling Billson"
+    }
+  },
+  {
+    "id": 166,
+    "text": "I tottered back to my room to dress for dinner, feeling like a toad under the harrow.",
+    "character": "Narrator",
+    "book": "The Inimitable Jeeves",
+    "year": 1923,
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "Aunt Agatha Makes a Bloomer"
+    }
   }
 ]
