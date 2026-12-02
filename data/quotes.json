@@ -2389,5 +2389,980 @@
       "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
       "story": "Aunt Agatha Makes a Bloomer"
     }
+  },
+  {
+    "id": 167,
+    "text": "I say, Jeeves, a man I met at the club last night told me to put my shirt on Privateer for the two o’clock race this afternoon. How about it?",
+    "character": "Bertie",
+    "book": "The Inimitable Jeeves",
+    "year": 1923,
+    "format": "dialogue",
+    "setup": "Bertie, consulting Jeeves on a racing tip:",
+    "dialogue_response": {
+      "text": "I should not advocate it, sir. The stable is not sanguine.",
+      "character": "Jeeves"
+    },
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "Jeeves in the Springtime"
+    }
+  },
+  {
+    "id": 168,
+    "text": "Talking of shirts, … have those mauve ones I ordered arrived yet?",
+    "character": "Bertie",
+    "book": "The Inimitable Jeeves",
+    "year": 1923,
+    "format": "dialogue",
+    "setup": "Bertie, on the new shirts he ordered:",
+    "dialogue_response": {
+      "text": "Yes, sir. I sent them back.",
+      "character": "Jeeves"
+    },
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "Jeeves in the Springtime"
+    }
+  },
+  {
+    "id": 169,
+    "text": "Cats! What about it? Are there any cats in the flat?",
+    "character": "Bertie",
+    "book": "The Inimitable Jeeves",
+    "year": 1923,
+    "format": "dialogue",
+    "setup": "Bertie, hearing a distinct sound of mewing from the next room:",
+    "dialogue_response": {
+      "text": "Only the three in your bedroom, sir.",
+      "character": "Jeeves"
+    },
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "Sir Roderick Comes to Lunch"
+    }
+  },
+  {
+    "id": 170,
+    "text": "Take it, Jeeves, take it. You may feel brainier after a night’s sleep. What is it Shakespeare calls sleep, Jeeves?",
+    "character": "Bertie",
+    "book": "Very Good, Jeeves",
+    "year": 1930,
+    "format": "dialogue",
+    "setup": "Bertie, after Jeeves admits he has no plan yet:",
+    "dialogue_response": {
+      "text": "Tired Nature’s sweet restorer, sir.",
+      "character": "Jeeves"
+    },
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "The Inferiority Complex of Old Sippy"
+    }
+  },
+  {
+    "id": 171,
+    "text": "have you ever pondered on Life?",
+    "character": "Bertie",
+    "book": "Very Good, Jeeves",
+    "year": 1930,
+    "format": "dialogue",
+    "setup": "Bertie, in a philosophical mood:",
+    "dialogue_response": {
+      "text": "From time to time, sir, in my leisure moments.",
+      "character": "Jeeves"
+    },
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "Jeeves and the Impending Doom"
+    }
+  },
+  {
+    "id": 172,
+    "text": "Suppose you were strolling through the illimitable jungle, Jeeves, and happened to meet a tiger cub.",
+    "character": "Bertie",
+    "book": "Right Ho, Jeeves",
+    "year": 1934,
+    "format": "dialogue",
+    "setup": "Bertie, explaining his latest scheme by analogy:",
+    "dialogue_response": {
+      "text": "The contingency is a remote one, sir.",
+      "character": "Jeeves"
+    },
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/right-ho-jeeves",
+      "story": null
+    }
+  },
+  {
+    "id": 173,
+    "text": "Golly, what a family! Next time you meet your Uncle Cyril, Jeeves, you can tell him from me that his sense of humour is morbid and unpleasant.",
+    "character": "Bertie",
+    "book": "Right Ho, Jeeves",
+    "year": 1934,
+    "format": "dialogue",
+    "setup": "Bertie, after hearing a story about Jeeves’s family:",
+    "dialogue_response": {
+      "text": "He is dead, sir.",
+      "character": "Jeeves"
+    },
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/right-ho-jeeves",
+      "story": null
+    }
+  },
+  {
+    "id": 174,
+    "text": "All the same, your methods are a bit rough, Jeeves.",
+    "character": "Bertie",
+    "book": "Right Ho, Jeeves",
+    "year": 1934,
+    "format": "dialogue",
+    "setup": "Bertie, still sore from Jeeves’s latest scheme:",
+    "dialogue_response": {
+      "text": "One cannot make an omelette without breaking eggs, sir.",
+      "character": "Jeeves"
+    },
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/right-ho-jeeves",
+      "story": null
+    }
+  },
+  {
+    "id": 175,
+    "text": "I’ve just been having a chat with young Tuppy, Jeeves. Did you happen to notice that he wasn’t looking very roguish this morning?",
+    "character": "Bertie",
+    "book": "Right Ho, Jeeves",
+    "year": 1934,
+    "format": "dialogue",
+    "setup": "Bertie, on Tuppy Glossop’s low spirits:",
+    "dialogue_response": {
+      "text": "Yes, sir. It seemed to me that Mr. Glossop’s face was sicklied o’er with the pale cast of thought.",
+      "character": "Jeeves"
+    },
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/right-ho-jeeves",
+      "story": null
+    }
+  },
+  {
+    "id": 176,
+    "text": "I’m not an ass. … Am I an ass, Jeeves?",
+    "character": "Bertie",
+    "book": "Right Ho, Jeeves",
+    "year": 1934,
+    "format": "dialogue",
+    "setup": "Bertie, seeking a second opinion:",
+    "dialogue_response": {
+      "text": "Possibly a little injudicious, sir.",
+      "character": "Jeeves"
+    },
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/right-ho-jeeves",
+      "story": null
+    }
+  },
+  {
+    "id": 177,
+    "text": "You are wrong, Jeeves. I have the thing well in hand.",
+    "character": "Bertie",
+    "book": "Right Ho, Jeeves",
+    "year": 1934,
+    "format": "dialogue",
+    "setup": "Bertie, confident in his own plan for once:",
+    "dialogue_response": {
+      "text": "You surprise me, sir.",
+      "character": "Jeeves"
+    },
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/right-ho-jeeves",
+      "story": null
+    }
+  },
+  {
+    "id": 178,
+    "text": "And, by the way, Jeeves, Mr. Fink-Nottle is in the market for bright, clean stories to use in his speech. Do you know any?",
+    "character": "Bertie",
+    "book": "Right Ho, Jeeves",
+    "year": 1934,
+    "format": "dialogue",
+    "setup": "Bertie, helping Gussie Fink-Nottle prepare a prize-giving speech:",
+    "dialogue_response": {
+      "text": "I know a story about two Irishmen, sir.",
+      "character": "Jeeves"
+    },
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/right-ho-jeeves",
+      "story": null
+    }
+  },
+  {
+    "id": 179,
+    "text": "this is a time for deeds, not words. Pack—and that right speedily.",
+    "character": "Bertie",
+    "book": "Carry On, Jeeves",
+    "year": 1925,
+    "format": "dialogue",
+    "setup": "Bertie, deciding it is time to leave town:",
+    "dialogue_response": {
+      "text": "I have packed, sir.",
+      "character": "Jeeves"
+    },
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "Without the Option"
+    }
+  },
+  {
+    "id": 180,
+    "text": "You’re all wrong about that mess jacket, Jeeves.",
+    "character": "Bertie",
+    "book": "Right Ho, Jeeves",
+    "year": 1934,
+    "format": "dialogue",
+    "setup": "Bertie, defending the white mess jacket he bought in Cannes:",
+    "dialogue_response": {
+      "text": "These things are matters of opinion, sir.",
+      "character": "Jeeves"
+    },
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/right-ho-jeeves",
+      "story": null
+    }
+  },
+  {
+    "id": 181,
+    "text": "Is that my tea, Jeeves?",
+    "character": "Bertie",
+    "book": "Right Ho, Jeeves",
+    "year": 1934,
+    "format": "dialogue",
+    "setup": "Bertie, half awake:",
+    "dialogue_response": {
+      "text": "No, sir. It is Mrs. Travers.",
+      "character": "Jeeves"
+    },
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/right-ho-jeeves",
+      "story": null
+    }
+  },
+  {
+    "id": 182,
+    "text": "I’m getting a check suit like that one of Mr. Byng’s.",
+    "character": "Bertie",
+    "book": "My Man Jeeves",
+    "year": 1919,
+    "format": "dialogue",
+    "setup": "Bertie, announcing a bold new purchase:",
+    "dialogue_response": {
+      "text": "Injudicious, sir, … It will not become you.",
+      "character": "Jeeves"
+    },
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "Leave It to Jeeves"
+    }
+  },
+  {
+    "id": 183,
+    "text": "Good Lord, Jeeves! You didn’t bribe him?",
+    "character": "Bertie",
+    "book": "Carry On, Jeeves",
+    "year": 1925,
+    "format": "dialogue",
+    "setup": "Bertie, suspecting foul play:",
+    "dialogue_response": {
+      "text": "Oh, no, sir. But it was his birthday last week, and I gave him a little present. I have always been fond of Egbert.",
+      "character": "Jeeves"
+    },
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "Without the Option"
+    }
+  },
+  {
+    "id": 184,
+    "text": "Jeeves, Mr. Little is in love with that female.",
+    "character": "Bertie",
+    "book": "The Inimitable Jeeves",
+    "year": 1923,
+    "format": "dialogue",
+    "setup": "Bertie, on Bingo Little’s latest romance:",
+    "dialogue_response": {
+      "text": "So I gathered, sir. She was slapping him in the passage.",
+      "character": "Jeeves"
+    },
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "Comrade Bingo"
+    }
+  },
+  {
+    "id": 185,
+    "text": "I ask you, Jeeves, as man to man, did you ever see such a chap?",
+    "character": "Bertie",
+    "book": "The Inimitable Jeeves",
+    "year": 1923,
+    "format": "dialogue",
+    "setup": "Bertie, on Bingo Little falling in love yet again:",
+    "dialogue_response": {
+      "text": "Mr. Little is certainly warmhearted, sir.",
+      "character": "Jeeves"
+    },
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "Bingo and the Little Woman"
+    }
+  },
+  {
+    "id": 186,
+    "text": "There is about great friendships between man and man (said the Oldest Member) a certain inevitability that can only be compared with the age-old association of ham and eggs.",
+    "character": "The Oldest Member",
+    "book": "The Clicking of Cuthbert",
+    "year": 1922,
+    "format": "setup_quote",
+    "setup": "On friendship:",
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/golf-stories",
+      "story": "A Woman Is Only a Woman"
+    }
+  },
+  {
+    "id": 187,
+    "text": "Love is a fever which, so to speak, drives off without wasting time on the address.",
+    "character": "The Oldest Member",
+    "book": "The Clicking of Cuthbert",
+    "year": 1922,
+    "format": "setup_quote",
+    "setup": "On falling in love:",
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/golf-stories",
+      "story": "A Woman Is Only a Woman"
+    }
+  },
+  {
+    "id": 188,
+    "text": "Few things draw two men together more surely than a mutual inability to master golf, coupled with an intense and ever-increasing love for the game.",
+    "character": "The Oldest Member",
+    "book": "The Clicking of Cuthbert",
+    "year": 1922,
+    "format": "setup_quote",
+    "setup": "On what really brings people together:",
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/golf-stories",
+      "story": "A Woman Is Only a Woman"
+    }
+  },
+  {
+    "id": 189,
+    "text": "It is the opinion of most thoughtful students of life that happiness in this world depends chiefly on the ability to take things as they come.",
+    "character": "Narrator",
+    "book": "Leave It to Psmith",
+    "year": 1923,
+    "format": "setup_quote",
+    "setup": "On the secret of happiness:",
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/leave-it-to-psmith",
+      "story": null
+    }
+  },
+  {
+    "id": 190,
+    "text": "Nothing in this world is sadder than the frequency with which we suspect our fellows without just cause.",
+    "character": "Narrator",
+    "book": "Leave It to Psmith",
+    "year": 1923,
+    "format": "setup_quote",
+    "setup": "On suspicion:",
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/leave-it-to-psmith",
+      "story": null
+    }
+  },
+  {
+    "id": 191,
+    "text": "There is probably no more depressing experience in the world than the process of engaging furnished apartments.",
+    "character": "Narrator",
+    "book": "Psmith in the City",
+    "year": 1910,
+    "format": "setup_quote",
+    "setup": "On house-hunting:",
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/psmith-in-the-city",
+      "story": null
+    }
+  },
+  {
+    "id": 192,
+    "text": "There is no more unfailing corrective to a scene of strife than the ‘What’s all this?’ of the London policeman.",
+    "character": "Narrator",
+    "book": "Psmith in the City",
+    "year": 1910,
+    "format": "setup_quote",
+    "setup": "On keeping the peace:",
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/psmith-in-the-city",
+      "story": null
+    }
+  },
+  {
+    "id": 193,
+    "text": "It has been my experience, sir, that the normal person enjoys seeing his or her name in print, irrespective of what is said about them.",
+    "character": "Jeeves",
+    "book": "Carry On, Jeeves",
+    "year": 1925,
+    "format": "setup_quote",
+    "setup": "Jeeves, on publicity:",
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "Jeeves Takes Charge"
+    }
+  },
+  {
+    "id": 194,
+    "text": "There is no other sphere in which a belief in oneself has such immediate effects as it has in golf.",
+    "character": "Narrator",
+    "book": "The Heart of a Goof",
+    "year": 1926,
+    "format": "setup_quote",
+    "setup": "On golf and self-belief:",
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/golf-stories",
+      "story": "The Magic Plus Fours"
+    }
+  },
+  {
+    "id": 195,
+    "text": "The man who can go into a patch of rough alone … and play his ball where it lies, is the man who will serve you faithfully and well.",
+    "character": "Alexander Paterson",
+    "book": "The Clicking of Cuthbert",
+    "year": 1922,
+    "format": "setup_quote",
+    "setup": "On judging a man’s character:",
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/golf-stories",
+      "story": "Ordeal by Golf"
+    }
+  },
+  {
+    "id": 196,
+    "text": "Sunday supper, unless done on a large and informal scale, is probably the most depressing meal in existence. There is a chill discomfort in the round of beef, an icy severity about the open jam tart.",
+    "character": "Narrator",
+    "book": "Psmith in the City",
+    "year": 1910,
+    "format": "setup_quote",
+    "setup": "On Sunday supper:",
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/psmith-in-the-city",
+      "story": null
+    }
+  },
+  {
+    "id": 197,
+    "text": "Nothing is more difficult for a young man than to find exactly the right remark with which to open conversation with a girl who has recently returned his letters.",
+    "character": "Narrator",
+    "book": "Meet Mr. Mulliner",
+    "year": 1927,
+    "format": "setup_quote",
+    "setup": "On getting your letters back:",
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/mr-mulliner-stories",
+      "story": "Portrait of a Disciplinarian"
+    }
+  },
+  {
+    "id": 198,
+    "text": "It is a little preparation of my own invention. It is the Worcester Sauce that gives it its colour.",
+    "character": "Jeeves",
+    "book": "Carry On, Jeeves",
+    "year": 1925,
+    "format": "situation",
+    "setup": "Jeeves’s first morning in Bertie’s service. Bertie, badly hungover, is handed a glass of something dark.",
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "Jeeves Takes Charge"
+    }
+  },
+  {
+    "id": 199,
+    "text": "There are moments when I can almost see the headlines: ‘Promising Young Artist Beans Baby With Axe.’",
+    "character": "Corky",
+    "book": "My Man Jeeves",
+    "year": 1919,
+    "format": "situation",
+    "setup": "Corky, an artist, has been ordered to paint a portrait of his uncle’s baby.",
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "Leave It to Jeeves"
+    }
+  },
+  {
+    "id": 200,
+    "text": "All a publisher has to do is to write cheques at intervals, while a lot of deserving and industrious chappies rally round and do the real work.",
+    "character": "Bertie",
+    "book": "My Man Jeeves",
+    "year": 1919,
+    "format": "situation",
+    "setup": "Bertie has set himself up as a publisher, for one book only.",
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "Leave It to Jeeves"
+    }
+  },
+  {
+    "id": 201,
+    "text": "A woman is only a woman, but a hefty drive is a slosh.",
+    "character": "The Oldest Member",
+    "book": "The Clicking of Cuthbert",
+    "year": 1922,
+    "format": "situation",
+    "setup": "Two golfing friends fell out over a girl. Now they are back on the links together.",
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/golf-stories",
+      "story": "A Woman Is Only a Woman"
+    }
+  },
+  {
+    "id": 202,
+    "text": "There are some things a chappie’s mind absolutely refuses to picture, and Aunt Julia singing ‘Rumpty-tiddley-umpty-ay’ is one of them.",
+    "character": "Bertie",
+    "book": "The Man with Two Left Feet",
+    "year": 1917,
+    "format": "situation",
+    "setup": "Bertie learns that his stately Aunt Julia was once a vaudeville star.",
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "Extricating Young Gussie"
+    }
+  },
+  {
+    "id": 203,
+    "text": "Comrade Bristow sneaks off and buys a sort of woollen sunset. … It is the suddenness of that waistcoat which hits you.",
+    "character": "Psmith",
+    "book": "Psmith in the City",
+    "year": 1910,
+    "format": "situation",
+    "setup": "A colleague at the bank has come to work in a loud new waistcoat.",
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/psmith-in-the-city",
+      "story": null
+    }
+  },
+  {
+    "id": 204,
+    "text": "Everything in this world, I like to think, is placed there for some useful end: but why the authorities unleashed Miss Peavey on us is beyond me.",
+    "character": "Psmith",
+    "book": "Leave It to Psmith",
+    "year": 1923,
+    "format": "situation",
+    "setup": "Psmith has just escaped from Miss Peavey, a poetess.",
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/leave-it-to-psmith",
+      "story": null
+    }
+  },
+  {
+    "id": 205,
+    "text": "… for sheer brain, Jeeves, you stand alone. All the other great thinkers of the age are simply in the crowd, watching you go by.",
+    "character": "Bingo Little",
+    "book": "The Inimitable Jeeves",
+    "year": 1923,
+    "format": "wildcard",
+    "setup": "Bingo Little, paying tribute to Jeeves:",
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "Jeeves in the Springtime"
+    }
+  },
+  {
+    "id": 206,
+    "text": "Sometimes I am positively appalled at what I see around me. … Sometimes it seems to me that the whole world is mentally unbalanced.",
+    "character": "Sir Roderick Glossop",
+    "book": "The Inimitable Jeeves",
+    "year": 1923,
+    "format": "wildcard",
+    "setup": "Sir Roderick Glossop, nerve specialist, over lunch:",
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "Sir Roderick Comes to Lunch"
+    }
+  },
+  {
+    "id": 207,
+    "text": "I am not saying that love is a bad thing, only that it is an unknown quantity.",
+    "character": "The Oldest Member",
+    "book": "The Clicking of Cuthbert",
+    "year": 1922,
+    "format": "wildcard",
+    "setup": "The Oldest Member, on romance:",
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/golf-stories",
+      "story": "A Woman Is Only a Woman"
+    }
+  },
+  {
+    "id": 208,
+    "text": "There is nothing so mellowing, so conducive to sweet and genial thoughts, as a real juicy one straight down the middle, and this was a pipterino.",
+    "character": "Narrator",
+    "book": "The Heart of a Goof",
+    "year": 1926,
+    "format": "wildcard",
+    "setup": "On the perfect drive:",
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/golf-stories",
+      "story": "Rodney Fails to Qualify"
+    }
+  },
+  {
+    "id": 209,
+    "text": "A man with a little home is all right, whereas a man without a little home is just a bit of flotsam on the ocean of life.",
+    "character": "William Mulliner",
+    "book": "Meet Mr. Mulliner",
+    "year": 1927,
+    "format": "wildcard",
+    "setup": "William Mulliner, freshly rejected:",
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/mr-mulliner-stories",
+      "story": "The Story of William"
+    }
+  },
+  {
+    "id": 210,
+    "text": "The man who can smile bravely when his putt is diverted by one of those beastly wormcasts is pure gold right through.",
+    "character": "Alexander Paterson",
+    "book": "The Clicking of Cuthbert",
+    "year": 1922,
+    "format": "wildcard",
+    "setup": "On the true test of character:",
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/golf-stories",
+      "story": "Ordeal by Golf"
+    }
+  },
+  {
+    "id": 211,
+    "text": "There is a keen sporting streak in Jeeves, and I knew he had been looking forward to a little flutter at the tables.",
+    "character": "Jeeves",
+    "book": "Very Good, Jeeves",
+    "year": 1930,
+    "format": "character_spotlight",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "Jeeves and the Yuletide Spirit"
+    }
+  },
+  {
+    "id": 212,
+    "text": "Few people have ever looked fouler than young Bingo in the fungus.",
+    "character": "Bingo Little",
+    "book": "The Inimitable Jeeves",
+    "year": 1923,
+    "format": "character_spotlight",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "Comrade Bingo"
+    }
+  },
+  {
+    "id": 213,
+    "text": "If ever there was a bloke at the very mention of whose name it would be excusable for people to tremble like aspens, that bloke is Sir Roderick Glossop.",
+    "character": "Sir Roderick Glossop",
+    "book": "Carry On, Jeeves",
+    "year": 1925,
+    "format": "character_spotlight",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "The Rummy Affair of Old Biffy"
+    }
+  },
+  {
+    "id": 214,
+    "text": "If Aunt Dahlia has a fault, it is that she is apt to address a vis-à-vis as if he were somebody half a mile away whom she had observed riding over hounds.",
+    "character": "Aunt Dahlia",
+    "book": "Right Ho, Jeeves",
+    "year": 1934,
+    "format": "character_spotlight",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/right-ho-jeeves",
+      "story": null
+    }
+  },
+  {
+    "id": 215,
+    "text": "I shall be very terse about Tuppy, giving it as my opinion that in all essentials he is more like a wart hog than an ex-member of a fine old English public school.",
+    "character": "Tuppy Glossop",
+    "book": "Right Ho, Jeeves",
+    "year": 1934,
+    "format": "character_spotlight",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/right-ho-jeeves",
+      "story": null
+    }
+  },
+  {
+    "id": 216,
+    "text": "Lord Emsworth, who had been standing perfectly still with vacant eyes, like a dog listening to a noise a long way off, came to life with a jerk.",
+    "character": "Lord Emsworth",
+    "book": "Leave It to Psmith",
+    "year": 1923,
+    "format": "character_spotlight",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/leave-it-to-psmith",
+      "story": null
+    }
+  },
+  {
+    "id": 217,
+    "text": "To take an example that lies to hand, it was the very fact that he possessed a brain like a buzz-saw that rendered the Efficient Baxter a bad sleeper.",
+    "character": "The Efficient Baxter",
+    "book": "Leave It to Psmith",
+    "year": 1923,
+    "format": "character_spotlight",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/leave-it-to-psmith",
+      "story": null
+    }
+  },
+  {
+    "id": 218,
+    "text": "There is about William a shameless absence of appreciation of class distinctions which recalls the worst excesses of the French Revolution.",
+    "character": "William the dog",
+    "book": "Meet Mr. Mulliner",
+    "year": 1927,
+    "format": "character_spotlight",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/mr-mulliner-stories",
+      "story": "Honeysuckle Cottage"
+    }
+  },
+  {
+    "id": 219,
+    "text": "Where others stroll, Comrade Jackson legs it like a highly-trained mustang of the prairie.",
+    "character": "Mike Jackson",
+    "book": "Psmith in the City",
+    "year": 1910,
+    "format": "character_spotlight",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/psmith-in-the-city",
+      "story": null
+    }
+  },
+  {
+    "id": 220,
+    "text": "Aunt Agatha always makes me feel as if I had gelatine where my spine ought to be.",
+    "character": "Aunt Agatha",
+    "book": "The Inimitable Jeeves",
+    "year": 1923,
+    "format": "character_spotlight",
+    "setup": null,
+    "dialogue_response": null,
+    "tags": [
+      "standard-ebooks"
+    ],
+    "source": {
+      "url": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+      "story": "The Delayed Exit of Claude and Eustace"
+    }
   }
 ]
