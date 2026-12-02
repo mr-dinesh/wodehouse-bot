@@ -8,25 +8,23 @@ Required env vars:
 """
 
 import os
-from atproto import Client as BskyClient
-
-
-def post_bluesky(text: str, reply_ref=None) -> dict:
-    """Posts to Bluesky. Returns the post ref (uri + cid) for thread replies."""
-    client = BskyClient()
-    client.login(os.environ["BSKY_HANDLE"], os.environ["BSKY_APP_PASSWORD"])
-    kwargs = {"text": text}
-    if reply_ref:
-        kwargs["reply_to"] = reply_ref
-    return client.send_post(**kwargs)
+from atproto import Client as BskyClient, models
 
 
 def publish(post_text: str, reply_text: str | None):
-    """Publishes to Bluesky. Handles threads for dialogues."""
-    try:
-        ref = post_bluesky(post_text)
-        if reply_text:
-            post_bluesky(reply_text, reply_ref=ref)
-        print("Bluesky: posted")
-    except Exception as e:
-        print(f"Bluesky error: {e}")
+    """Publishes to Bluesky; a dialogue's reply goes in as a thread reply.
+
+    Errors are not caught: a failed post should fail the workflow run and
+    keep the quote out of the posted history.
+    """
+    client = BskyClient()
+    client.login(os.environ["BSKY_HANDLE"], os.environ["BSKY_APP_PASSWORD"])
+    post = client.send_post(text=post_text)
+    if reply_text:
+        # send_post wants a ReplyRef (root + parent), not the raw response.
+        ref = models.create_strong_ref(post)
+        client.send_post(
+            text=reply_text,
+            reply_to=models.AppBskyFeedPost.ReplyRef(root=ref, parent=ref),
+        )
+    print("Bluesky: posted")
