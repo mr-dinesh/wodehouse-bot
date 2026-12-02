@@ -29,9 +29,15 @@ def save_posted(posted: set[int]):
     POSTED_FILE.write_text(json.dumps(sorted(posted)))
 
 
+def fits(entry: dict) -> bool:
+    post, reply = render(entry)
+    return len(post) <= 300 and (reply is None or len(reply) <= 300)
+
+
 def load_quotes(fmt: str) -> list[dict]:
     data = json.loads(Path("data/quotes.json").read_text())
-    pool = [q for q in data if q["format"] == fmt]
+    # Bluesky rejects posts over 300 characters; never pick one that won't fit.
+    pool = [q for q in data if q["format"] == fmt and fits(q)]
     if not pool:
         raise ValueError(f"No quotes found for format '{fmt}'")
     return pool

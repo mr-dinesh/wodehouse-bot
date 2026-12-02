@@ -108,12 +108,9 @@
     "character": "Bertie",
     "book": "The Code of the Woosters",
     "year": 1938,
-    "format": "dialogue",
-    "setup": "Bertie, on the complications of his current romantic situation:",
-    "dialogue_response": {
-      "text": "If I might suggest, sir, a brief period of silence would serve you admirably at this juncture.",
-      "character": "Jeeves"
-    },
+    "format": "simile",
+    "setup": null,
+    "dialogue_response": null,
     "tags": [
       "dialogue",
       "Bertie",
@@ -319,8 +316,8 @@
     "character": "Pelham Grenville Wodehouse",
     "book": "Performing Flea",
     "year": 1953,
-    "format": "setup_quote",
-    "setup": "PG Wodehouse, reflecting on a career in letters:",
+    "format": "simile",
+    "setup": null,
     "dialogue_response": null,
     "tags": [
       "setup_quote",
@@ -370,8 +367,8 @@
     "character": "Bertie",
     "book": "The Inimitable Jeeves",
     "year": 1923,
-    "format": "situation",
-    "setup": "When a scheme, for once, does not go as Aunt Agatha planned:",
+    "format": "simile",
+    "setup": null,
     "dialogue_response": null,
     "tags": [
       "situation",
@@ -448,8 +445,8 @@
     "character": "Narrator",
     "book": "The Luck of the Bodkins",
     "year": 1935,
-    "format": "setup_quote",
-    "setup": "In one of the most celebrated opening sentences in English comic fiction:",
+    "format": "simile",
+    "setup": null,
     "dialogue_response": null,
     "tags": [
       "France",
@@ -484,8 +481,8 @@
     "character": "Bertie",
     "book": "The Code of the Woosters",
     "year": 1938,
-    "format": "setup_quote",
-    "setup": "Bertie, deploying Jeeves's secret weapon against Roderick Spode:",
+    "format": "simile",
+    "setup": null,
     "dialogue_response": null,
     "tags": [
       "Bertie",
@@ -613,8 +610,8 @@
     "character": "Bertie",
     "book": "The Code of the Woosters",
     "year": 1938,
-    "format": "situation",
-    "setup": "Bertie, on the depth of his personal loyalty:",
+    "format": "simile",
+    "setup": null,
     "dialogue_response": null,
     "tags": [
       "situation",
@@ -645,8 +642,8 @@
     "character": "Pelham Grenville Wodehouse",
     "book": "Performing Flea",
     "year": 1953,
-    "format": "wildcard",
-    "setup": "Wodehouse, on the novelist's position in the literary pecking order:",
+    "format": "simile",
+    "setup": null,
     "dialogue_response": null,
     "tags": [
       "wildcard",
@@ -662,8 +659,8 @@
     "character": "Pelham Grenville Wodehouse",
     "book": "Performing Flea",
     "year": 1953,
-    "format": "wildcard",
-    "setup": "Wodehouse, on the two schools of novel-writing and which camp he occupies:",
+    "format": "simile",
+    "setup": null,
     "dialogue_response": null,
     "tags": [
       "wildcard",
@@ -1712,7 +1709,7 @@
   },
   {
     "id": 127,
-    "text": "We must remind ourselves that it is Baxter’s misfortune rather than his fault that he looks like a dyspeptic lizard.’",
+    "text": "We must remind ourselves that it is Baxter’s misfortune rather than his fault that he looks like a dyspeptic lizard.",
     "character": "Psmith",
     "book": "Leave It to Psmith",
     "year": 1923,
@@ -2273,7 +2270,7 @@
   },
   {
     "id": 160,
-    "text": "Goes through his master’s clothes like a jealous wife.’",
+    "text": "Goes through his master’s clothes like a jealous wife.",
     "character": "Narrator",
     "book": "The Small Bachelor",
     "year": 1927,

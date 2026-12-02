@@ -6,6 +6,21 @@ reply_text is only set for dialogues (posted as a thread reply).
 HASHTAGS = "#PGWodehouse #Wodehouse #ClassicLit"
 
 
+def bold(text: str) -> str:
+    """Bluesky has no bold, so use Unicode maths bold letters and digits."""
+    out = []
+    for ch in text:
+        if "A" <= ch <= "Z":
+            out.append(chr(0x1D400 + ord(ch) - ord("A")))
+        elif "a" <= ch <= "z":
+            out.append(chr(0x1D41A + ord(ch) - ord("a")))
+        elif "0" <= ch <= "9":
+            out.append(chr(0x1D7CE + ord(ch) - ord("0")))
+        else:
+            out.append(ch)
+    return "".join(out)
+
+
 def render(entry: dict) -> tuple[str, str | None]:
     fmt = entry["format"]
     if fmt == "simile":
@@ -34,7 +49,7 @@ def _simile(e):
 
 def _setup_quote(e):
     return (
-        f'_{e["setup"]}_\n\n'
+        f'{e["setup"]}\n\n'
         f'"{e["text"]}"\n\n'
         f'— {e["character"]}, {e["book"]} ({e["year"]})\n\n'
         f"{HASHTAGS}"
@@ -43,18 +58,18 @@ def _setup_quote(e):
 
 def _dialogue(e) -> tuple[str, str]:
     post = (
-        f'_{e["setup"]}_\n\n'
-        f'**{e["character"]}:** "{e["text"]}"\n\n'
+        f'{e["setup"]}\n\n'
+        f'{bold(e["character"])}: "{e["text"]}"\n\n'
         f'— {e["book"]} ({e["year"]})\n\n'
         f"{HASHTAGS}"
     )
-    reply = f'**{e["dialogue_response"]["character"]}:** "{e["dialogue_response"]["text"]}"'
+    reply = f'{bold(e["dialogue_response"]["character"])}: "{e["dialogue_response"]["text"]}"'
     return post, reply
 
 
 def _character_spotlight(e):
     return (
-        f'**{e["character"]}**\n\n'
+        f'{bold(e["character"])}\n\n'
         f'"{e["text"]}"\n\n'
         f'— {e["book"]} ({e["year"]})\n\n'
         f"{HASHTAGS}"
@@ -72,7 +87,7 @@ def _situation(e):
 
 def _wildcard(e):
     return (
-        f'_{e["setup"]}_\n\n'
+        f'{e["setup"]}\n\n'
         f'"{e["text"]}"\n\n'
         f'— {e["character"]}, {e["book"]} ({e["year"]})\n\n'
         f"{HASHTAGS}"
